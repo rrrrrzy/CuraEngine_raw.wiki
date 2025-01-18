@@ -1,7 +1,5 @@
 # Building CuraEngine From Source
 
-Saumya Jain edited this page on Sep 3, 2024 · [20 revisions](https://github.com/Ultimaker/CuraEngine/wiki/Building-CuraEngine-From-Source/_history)
-
 > **Note:**
 > We are currently in the process of switch our builds and pipelines to an approach which uses [Conan](https://conan.io/) and pip to manage our dependencies, which are stored on our JFrog Artifactory server and in the pypi.org. At the moment not everything is fully ported yet, so bear with us.
 
