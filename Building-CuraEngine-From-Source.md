@@ -45,14 +45,14 @@ That said, installing our config goes as follows:
 
 ```bash
 pip install conan==1.65
-conan config install https://github.com/ultimaker/conan-config.git
+conan config install https://github.com/rrrrrzy/conan-config.git
 conan profile new default --detect --force
 ```
 
 ### 2. Clone CuraEngine
 
 ```bash
-git clone https://github.com/Ultimaker/CuraEngine.git
+git clone https://github.com/rrrrrzy/CuraEngine_raw.git
 cd CuraEngine
 ```
 
